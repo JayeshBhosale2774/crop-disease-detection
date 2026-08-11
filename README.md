@@ -3,7 +3,8 @@
 ## Overview
 
 Crop Disease Detection is an AI-powered web application that helps farmers and researchers identify crop diseases from leaf images. The system uses image recognition and machine learning techniques to analyze uploaded images and predict possible diseases.
-
+## deployment Link:
+https://crop-disease-detection-red.vercel.app/  
 ## Features
 
 - Upload crop leaf images
